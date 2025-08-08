@@ -38,12 +38,12 @@ const Navigation = () => {
 
   return (
     <>
-      <nav ref={navRef} className="fixed top-0 left-0 right-0 z-40 p-6">
+      <nav ref={navRef} className="fixed top-10  left-0 right-0 z-40 p-6">
         <div className="glass-card px-6 py-4 mx-auto max-w-7xl">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <div className="text-2xl font-bold text-glow">
-              Azka
+              Azka Shidqi Budiman
             </div>
             
             {/* Desktop Navigation */}
@@ -62,7 +62,7 @@ const Navigation = () => {
               {/* Social Icons */}
               <div className="flex items-center space-x-4 ml-8">
                 <a 
-                  href="https://github.com" 
+                  href="https://github.com/Askaa10" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-foreground hover:text-primary transition-colors duration-300"
@@ -70,7 +70,7 @@ const Navigation = () => {
                   <GithubLogo size={24} />
                 </a>
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/aska-shidqi-budiman-39307a349/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-foreground hover:text-primary transition-colors duration-300"
@@ -113,7 +113,7 @@ const Navigation = () => {
               {/* Mobile Social Icons */}
               <div className="flex items-center space-x-6 pt-8">
                 <a 
-                  href="https://github.com" 
+                  href="https://github.com/Askaa10" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-foreground hover:text-primary transition-colors duration-300"
@@ -121,7 +121,7 @@ const Navigation = () => {
                   <GithubLogo size={32} />
                 </a>
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/aska-shidqi-budiman-39307a349/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-foreground hover:text-primary transition-colors duration-300"

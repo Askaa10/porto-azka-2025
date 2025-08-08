@@ -12,28 +12,26 @@ const Portfolio = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Initialize Locomotive Scroll after loading completes
+    let scroll: any;
     if (!isLoading && scrollRef.current) {
       import('locomotive-scroll').then((LocomotiveScroll) => {
-        const scroll = new LocomotiveScroll.default({
+        scroll = new LocomotiveScroll.default({
           el: scrollRef.current!,
           smooth: true,
-          multiplier: 1,
+          multiplier: 0.7, // lebih ringan
           class: 'is-reveal',
           smartphone: {
-            smooth: true
+            smooth: false // matikan smooth di mobile agar lebih ringan
           },
           tablet: {
             smooth: true
           }
         });
-
-        // Clean up on unmount
-        return () => {
-          if (scroll) scroll.destroy();
-        };
       });
     }
+    return () => {
+      if (scroll) scroll.destroy();
+    };
   }, [isLoading]);
 
   const handlePreloaderComplete = () => {
@@ -44,6 +42,7 @@ const Portfolio = () => {
     <div className="min-h-screen bg-background text-foreground">
       {isLoading && <Preloader onComplete={handlePreloaderComplete} />}
       
+      
       {!isLoading && (
         <>
           <Navigation />
@@ -53,19 +52,17 @@ const Portfolio = () => {
                 <HeroSection />
               </div>
               
-              <div data-scroll-section>
+              <div >
                 <AboutSection />
               </div>
               
-              <div data-scroll-section>
+              <div >
                 <ProjectsSection />
               </div>
               
-              <div data-scroll-section>
-                <ContactSection />
-              </div>
-              
-              <div data-scroll-section>
+              <div >
+                <ContactSection />      
+             
                 <Footer />
               </div>
             </main>
